@@ -1,0 +1,5 @@
+node_modules/
+.wrangler/
+.env*
+*Private_Setup*
+*backup*.json
