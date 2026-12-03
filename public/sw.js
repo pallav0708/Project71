@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='project71-full-v1.2.1';
+const CACHE='project71-full-v1.3.0';
 const ROOT=new URL('./',self.registration.scope).href;
 const FILES=['','full.css','full.js','manifest.webmanifest','icon-192.png','icon-512.png','manifest-v12.webmanifest','project71-mono-192-v12.png','project71-mono-512-v12.png','project71-apple-v12.png','apple-touch-icon.png'];
 async function clean(r){if(!r.ok)throw Error('Unable to cache '+r.url);return new Response(await r.arrayBuffer(),{status:r.status,statusText:r.statusText,headers:r.headers});}
