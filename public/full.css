@@ -97,3 +97,13 @@ button.quiet{color:var(--muted)}button:focus-visible,input:focus,select:focus,te
 .metric,.modal>.card{background:#202B22}.modal>.card:before{background:#53624F}
 .notice{border-left-color:var(--attention);background:#FFB4540D}.attention,button.quiet.attention{color:var(--attention)}
 #toast{border-color:var(--success)}.complete{background:#43E5A01A;border-color:var(--success)}
+
+/* Independent supplement tracker — 2.2 */
+.supplement-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:3px}
+.supplement-grid .habit-disc{width:43px;height:43px;font-size:14px}
+.supplement-grid .habit strong{font-size:10px;letter-spacing:-.2px;white-space:normal;line-height:1.2;text-align:center;min-height:12px}
+.supplement-grid .habit small{font-size:10px;text-align:center}
+.supplement-grid .habit:disabled{opacity:1;cursor:default}
+.supplement-grid .habit:disabled .habit-disc.not-due{color:#929E92;border-color:#354037;background:#171D18}
+.supplement-grid .habit:disabled strong,.supplement-grid .habit:disabled small{color:#929E92}
+@media(max-width:375px){.supplement-grid{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:10px}.supplement-grid .habit-disc{width:46px;height:46px}.supplement-grid .habit strong{font-size:11px}}
