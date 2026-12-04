@@ -50,3 +50,50 @@ button.mini{min-height:44px}button.quiet{color:var(--muted)}button:active{transf
 .metric{background:#222;padding:15px}.metric .eyebrow{letter-spacing:.7px;font-size:10px}
 @media(max-width:360px){main{padding-inline:13px}.habit-disc{width:43px;height:43px}.habit-grid{gap:2px}.hero-weight,.training-hero{padding:16px}.display-number{font-size:38px}.sport-tile{padding:10px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* Volt Performance — v2.1 */
+:root{--bg:#0D100E;--card:#1C241D;--line:#354037;--muted:#A5B0A5;--dim:#929E92;--accent:#C6F432;--success:#43E5A0;--recovery:#70AAFF;--attention:#FFB454;color:#F5F5F5;background:var(--bg)}
+body,.shell{background:var(--bg);color:#F5F5F5}
+.brandmark{background:var(--accent);border-color:var(--accent);color:#0D100E;font-weight:850}
+header .brand{color:#F5F5F5}header .tag{color:var(--muted)}
+button.primary{background:var(--accent);border-color:var(--accent);color:#0D100E}
+button.quiet{color:var(--muted)}button:focus-visible,input:focus,select:focus,textarea:focus{outline-color:var(--accent)}
+.datebar button,.datepick{background:#182019;color:#F5F5F5}
+.hero-weight{background:linear-gradient(145deg,#26332A,#1C241D 75%)}
+.training-hero{background:linear-gradient(140deg,#303E20,#202D1B 75%);border:1px solid #43572C}
+.training-hero .eyebrow{color:var(--accent)}.training-hero small{color:#BDCCAC}
+.training-hero.training-done{background:linear-gradient(140deg,#183C2A,#1C241D);border-color:#2A6545}
+.training-done .eyebrow{color:var(--success)}
+.training-hero.training-recovery{background:linear-gradient(140deg,#20354A,#19242A);border-color:#344F6A}
+.training-recovery .eyebrow{color:var(--recovery)}.training-recovery small{color:#B5CBE3}
+.training-recovery button.primary{background:var(--recovery);border-color:var(--recovery)}
+.ux-ring{background:conic-gradient(var(--accent) var(--p),#3A4A32 var(--p))}
+.ux-ring>div{background:#202A21}.ux-ring strong{color:var(--accent)}
+.progress{background:#364331}.progress>i{background:var(--accent)}
+.page-nutrition .ux-ring{background:conic-gradient(var(--success) var(--p),#31473D var(--p))}
+.page-nutrition .ux-ring strong{color:var(--success)}
+.sport-tile{background:var(--card)}.sport-symbol,.sport-verb{color:var(--accent)}
+.sport-swim,.recovery-tile{background:linear-gradient(150deg,#1C3040,#19252A)}
+.sport-swim .sport-symbol,.sport-swim .sport-verb,.recovery-tile .smallnum{color:var(--recovery)}
+.recovery-tile button.primary{background:var(--recovery);border-color:var(--recovery)}
+.sport-done .sport-symbol,.sport-done .sport-verb{color:var(--success)}
+.sport-running .sport-verb{color:var(--attention)}
+.habit-disc{background:#1C241D;border-color:#47583F;color:var(--accent)}
+.habit-disc.checked,.check.done{background:var(--success);color:#0D100E;border-color:var(--success)}
+.habit-disc.partial,.habit-disc.skipped{color:var(--attention);border-color:var(--attention)}
+.timeline .line,.next-exercise,.focus-mode details{border-color:var(--line)}
+.ux-group{background:var(--card)}.ux-group[open]>summary{border-color:var(--line)}
+.nav{background:#0D100EF5;border-color:#29342B}.nav button.active{color:var(--accent)}.nav button.active .icon{filter:none}
+.chips button.current{color:var(--accent);border-color:var(--accent);background:#C6F43214}
+.exercise-segments i{background:#354037}.exercise-segments .finished{background:var(--success)}.exercise-segments .selected{background:var(--accent)}
+.focus-mode .setrow{border-color:#283429}.focus-mode .setrow input{background:#1C241D}
+.focus-mode .setrow.current{background:#28351D}.focus-mode .setrow.done{opacity:1}.focus-mode .setrow.done>span:last-child{color:var(--success)}
+.focus-mode .timer{border-color:var(--accent);background:radial-gradient(circle,#26341B,#0D100E)}
+.focus-mode .timer .big{color:var(--accent)}.focus-mode .timerbox[data-stage="rest"] .timer{border-color:var(--recovery);background:radial-gradient(circle,#1D3042,#0D100E)}
+.focus-mode .timerbox[data-stage="rest"] .timer .big{color:var(--recovery)}
+.focus-mode .timerbox[data-stage="transition"] .timer{border-color:var(--attention)}.focus-mode .timerbox[data-stage="transition"] .timer .big{color:var(--attention)}
+.page-journal .hero-weight{background:linear-gradient(145deg,#20354A,#19242A)}
+.page-journal .hero-weight .display-number{color:var(--recovery)}.page-journal .hero-weight button.primary{background:var(--recovery);border-color:var(--recovery)}
+.metric,.modal>.card{background:#202B22}.modal>.card:before{background:#53624F}
+.notice{border-left-color:var(--attention);background:#FFB4540D}.attention,button.quiet.attention{color:var(--attention)}
+#toast{border-color:var(--success)}.complete{background:#43E5A01A;border-color:var(--success)}
