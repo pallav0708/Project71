@@ -56,3 +56,6 @@ Read this reference and current source before making changes; do not restart dev
 - All new set rest timers default to 60 seconds; extensions and transitions unchanged.
 - Simplified four-slot daily meal tracking, with separate supplement tracking and historical meal templates retained. Legacy flexible rotation resolves to a standard meal on new dates.
 - Source syntax checked; live deployment and device acceptance not yet verified.
+
+## V2.3.1
+- Morning and evening protein servings independently tracked as supplements; optional evening food excluded from required meal adherence. Existing logged meal templates retained; no inferred supplement intake. Source syntax checked; live device testing pending.
