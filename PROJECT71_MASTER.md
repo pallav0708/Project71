@@ -59,3 +59,6 @@ Read this reference and current source before making changes; do not restart dev
 
 ## V2.3.1
 - Morning and evening protein servings independently tracked as supplements; optional evening food excluded from required meal adherence. Existing logged meal templates retained; no inferred supplement intake. Source syntax checked; live device testing pending.
+
+## V2.3.2
+- Removed manual sleep and wake-up controls from Today, Journal and routine settings, and average sleep from Progress. Existing sleep data retained in backups and exports. Energy, motivation and reflections unchanged. No Apple Health integration added. Source syntax and UI removal checks passed; live device testing pending.
