@@ -51,3 +51,8 @@ User is satisfied enough to use the app for a few days, then report back. Do not
 
 ## Maintenance instruction for future sessions
 Read this reference and current source before making changes; do not restart development or ask the user to repeat established requirements. Update this document with every meaningful release, including decisions, code version, test evidence, limitations and next steps. Keep user-specific information in the private setup/backup and conversation project, not public documentation. Report Completed / Needs fixing / Requires decision in plain language where helpful. If offering approval choices, allow additional free-text instructions. Never promise unattended future work.
+
+## V2.3.0 — routine simplification
+- All new set rest timers default to 60 seconds; extensions and transitions unchanged.
+- Simplified four-slot daily meal tracking, with separate supplement tracking and historical meal templates retained. Legacy flexible rotation resolves to a standard meal on new dates.
+- Source syntax checked; live deployment and device acceptance not yet verified.
