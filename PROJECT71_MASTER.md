@@ -62,3 +62,6 @@ Read this reference and current source before making changes; do not restart dev
 
 ## V2.3.2
 - Removed manual sleep and wake-up controls from Today, Journal and routine settings, and average sleep from Progress. Existing sleep data retained in backups and exports. Energy, motivation and reflections unchanged. No Apple Health integration added. Source syntax and UI removal checks passed; live device testing pending.
+
+## V2.4.0 — focused tracking
+- Today, Train, Nutrition and Progress navigation only. Removed external activity tiles, Journal navigation, table tennis/swimming summary metrics and obsolete routine controls. Existing records remain in storage and exports. No watch integration. Source syntax checked; live deployment/device acceptance pending.
